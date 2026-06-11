@@ -16,7 +16,3 @@ print(f"Success Rate: {success_rate:.2f}%")
 print(f"Production: {is_production}")
 print(f"Last Error: {last_error}")
 
- 
-git --version
-
-git init
